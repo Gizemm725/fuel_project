@@ -1,0 +1,9 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14
+requests>=2.31
+pandas>=2.0
+geopy>=2.4
+python-dotenv>=1.0
+scipy>=1.11
+psycopg2-binary>=2.9
+networkx>=3.0
