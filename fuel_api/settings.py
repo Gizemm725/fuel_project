@@ -70,7 +70,7 @@ REST_FRAMEWORK = {
 }
 
 # OpenRouteService API Key - Get yours at https://openrouteservice.org/dev/#/signup
-ORS_API_KEY = os.environ.get('ORS_API_KEY', 'eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6ImVhZTM3NTVjZmVmNjRhOTU4NmQyMDBlM2E5MzcyMzNhIiwiaCI6Im11cm11cjY0In0=')
+ORS_API_KEY = os.environ.get('ORS_API_KEY', 'your-api-key-here')
 
 # Fuel station data file path
 FUEL_PRICES_CSV = BASE_DIR / 'fuel-prices-for-be-assessment.csv'
